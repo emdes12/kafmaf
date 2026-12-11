@@ -65,8 +65,8 @@ const uid = useId()
         </div>
       </div>
       <div class="kind">
-        <span>Membership</span>
-        <strong>ID Card</strong>
+        <span>Non Governmental Organization</span>
+        <strong>Membership Card</strong>
       </div>
     </header>
     <div class="hairline" />
